@@ -1,0 +1,68 @@
+name: step2win
+description: "Step2Win - Walk, Capture, Win!"
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # HTTP Client for REST API
+  http: ^1.1.0
+  
+  # Notifications
+  flutter_local_notifications: ^17.0.0
+  
+  # GPS & Location
+  geolocator: ^10.1.0
+  pedometer: ^4.0.1
+  
+  # Map Integration
+  flutter_map: ^6.0.0
+  latlong2: ^0.9.0
+  
+  # UI & Utilities
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  shared_preferences: ^2.2.2
+  flutter_native_splash: ^2.3.5
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+
+# Native splash screen configuration - Kingdom Theme
+flutter_native_splash:
+  color: "#00D4FF"  # Beam blue background
+  # Use icon-based splash (no image required)
+  android: true
+  ios: true
+  web: false
+  android_12:
+    color: "#00D4FF"
+    icon_background_color: "#E74C3C"
+
+# App launcher icon configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_launcher_icon.png"
+  adaptive_icon_background: "#1A1B2E"  # Dark background
+  adaptive_icon_foreground: "assets/images/app_launcher_icon.png"
+  # For better Android 13+ support
+  remove_alpha_ios: true
